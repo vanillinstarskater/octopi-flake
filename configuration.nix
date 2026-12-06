@@ -33,7 +33,7 @@
       enable = true;
       ports = [4128];
       settings = {
-        PasswordAuthentication = true; # TODO: Disable after copying the key over
+        PasswordAuthentication = false;
         AllowUsers = ["starskater"];
       };
     };
