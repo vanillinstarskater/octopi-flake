@@ -16,6 +16,9 @@
     generic-extlinux-compatible.enable = true;
   };
 
+  # Use the Raspberry Pi kernel instead of the vanilla one
+  boot.kernelPackages = pkgs.linuxPackages_rpi4;
+
   # Need a user and some tools for administration
   users.users.starskater = {
     isNormalUser = true;
