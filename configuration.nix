@@ -23,8 +23,9 @@
   };
   environment.systemPackages = with pkgs; [
     git
-    rsync
     neovim
+    raspi-utils
+    rsync
   ];
 
   # Openssh for administration, and Octoprint
